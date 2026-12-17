@@ -36,7 +36,11 @@ My cybersecurity learning and practical experience cover:
 - Incident response and security documentation.
 
 I continue to strengthen these skills through TryHackMe labs, independent projects and virtual lab environments.
+## 🚀 My Cybersecurity Projects
 
+Explore my practical cybersecurity projects, hands-on investigations and technical exercises in the Projects directory.
+
+👉 **[View My Cybersecurity Projects](https://github.com/stonecode-cyber/My-Cybersecurity-Journey/tree/main/Projects)**
 ---
 
 ## 🎯 Goals of This Repository
