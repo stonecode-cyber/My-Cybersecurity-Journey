@@ -1,6 +1,6 @@
 # 🛡️ My Cybersecurity Journey
 
-Welcome to my Cybersecurity Journey repository — a record of my transition from education into cybersecurity.
+Welcome to my Cybersecurity Journey repository, a record of my transition from education into cybersecurity.
 
 This repository showcases my continuous learning, professional development, hands-on projects and technical investigations as I develop my skills in **Security Operations (SOC), Blue Team operations and threat detection**.
 
