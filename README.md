@@ -1,132 +1,174 @@
 # 🛡️ My Cybersecurity Journey
 
-Welcome to my Cybersecurity Journey Repository, a documentation of my transition from an educational background into the ever-evolving world of cybersecurity.  
-This space captures my learning process, hands-on documentation, and project work as I build and apply cybersecurity knowledge with discipline, curiosity, and a passion for creating safer digital environments.
+Welcome to my Cybersecurity Journey Repository — a record of my transition from education into cybersecurity.
+
+This repository showcases my continuous learning, professional development, hands-on projects and technical investigations as I work towards becoming a cybersecurity professional, with a focus on **Security Operations (SOC), Blue Team operations and threat detection**.
+
+My goal is simple: to keep learning, building practical skills and contributing towards a safer cyberspace.
 
 ---
 
 ## 👤 About Me
 
-I'm **Lateef Abiodun Adekola**, an educator turnedcybersecurity enthusiast as a  SOC analyst.
-With a strong background in education, mentoring, and community development, I’ve always been driven by the belief that *knowledge becomes powerful when shared for positive change.*  
+I'm **Lateef Abiodun Adekola**, an educator turned cybersecurity professional in development, with a growing focus on Security Operations and Blue Team security.
 
-My journey into cybersecurity began with the goal of expanding this belief into the digital space, ensuring that information, systems, and people remain secure through awareness, best practices, and technical expertise.
+My background in education, mentoring and community development has strengthened my communication, analytical thinking, problem-solving and knowledge-sharing skills.
+
+My interest in cybersecurity grew from recognising the increasing risks facing individuals and organisations in the digital world. This inspired me to transition into a field where I can contribute to protecting systems, information and people.
+
+I am committed to developing practical skills through structured learning, hands-on labs and independent investigations.
 
 ---
 
 ## 🎓 Educational & Professional Background
 
-- 🎓 Background in **Education**, specialized in Biology, with extensive experience as a teacher, mentor, and program coordinator, focused on knowledge transfer, learning development, and capacity building.  
-- 📘 Completed:CompTIA and  Google Cybersecurity Professional Certificate**, where I gained practical, hands-on experience in:
-  - Security risk management and incident response  
-  - Network and systems security fundamentals  
-  - Tools like **Wireshark**, **Nmap**, and **SIEM platforms**  
-  - Detecting and responding to security incidents  
-  - Writing and interpreting security documentation and playbooks  
+- **B.Sc.Ed Biology** – Educational background with experience in teaching, mentoring and programme coordination.
+- **Google Cybersecurity Professional Certificate** – Completed August 2025.
+- **CompTIA Security+** – Successfully passed August 2026.
 
-Currently, I’m expanding my technical skills through independent cybersecurity projects and **TryHackMe labs**, documenting each stage to strengthen both understanding and reproducibility.
+My cybersecurity learning and practical experience cover:
+
+- Security monitoring and incident investigation.
+- Network security and traffic analysis.
+- Windows event log analysis and endpoint monitoring.
+- Threat intelligence and threat hunting fundamentals.
+- SIEM investigations using Splunk.
+- Incident response and security documentation.
+
+I continue to strengthen these skills through TryHackMe labs, independent projects and virtual lab environments.
 
 ---
 
 ## 🎯 Goals of This Repository
 
-This repository serves as both a **learning archive** and a **professional portfolio**.  
-Here, I will:
-- Document my **Google Cybersecurity course exercises, case studies, and analyses**  
-- Develop and refine **incident response reports** and **configuration documentation**  
-- Build a structured record of **TryHackMe projects and practical labs**  
-- Create and organize **security policies, SOPs, and best practice guides**  
-- Reflect on key milestones and professional growth throughout my cybersecurity journey
+This repository serves as both a learning archive and a professional portfolio.
+
+It documents my efforts to:
+
+- Develop practical cybersecurity and SOC Analyst skills.
+- Document TryHackMe exercises and investigations.
+- Build independent cybersecurity projects.
+- Practise security monitoring, threat detection and incident analysis.
+- Develop technical reports, investigation walkthroughs and documentation.
+- Track my certifications, learning milestones and professional growth.
 
 ---
 
 ## 📂 Repository Structure
 
-| Folder | Description |
-|--------|--------------|
-| **google_cybersecurity_course/** | Documented exercises, labs, and reports from the Google Cybersecurity Professional Certificate |
-| **tryhackme_projects/** | Practical lab work, walkthroughs, and task documentation from TryHackMe |
-| **documentation/** | Technical documentation, configuration procedures, and SOPs |
-| **projects/** | Independent cybersecurity projects and applied learning tasks |
-| **learning_resources/** | Study materials, references, and curated cybersecurity reading lists |
-| **certifications/** | Certificates, achievements, and progress tracking documents |
+| **Folder** | **Description** |
+|---|---|
+| `google_cybersecurity_course/` | Google Cybersecurity certificate exercises and documentation. |
+| `tryhackme_projects/` | TryHackMe labs, practical exercises and walkthroughs. |
+| `documentation/` | Technical documentation, procedures and security guides. |
+| `projects/` | Independent cybersecurity projects and investigations. |
+| `learning_resources/` | Study materials and useful cybersecurity references. |
+| `certifications/` | Professional certifications and achievements. |
 
 ---
 
 ## 🧰 Tools & Technologies
 
-- **Operating Systems:** Linux (Ubuntu, Kali), Windows  
-- **Security Tools:** Wireshark, Nmap, Metasploit, Burp Suite  
-- **SIEM & Monitoring:** Google Cloud Security, Splunk (introductory level)  
-- **Documentation Tools:** Microsoft Word, Excel, Markdown  
-- **Other Skills:** Network configuration, system hardening, and report writing  
+**Network Analysis:** Wireshark, NetworkMiner, Nmap.
+
+**Security Monitoring:** Splunk, Snort, Windows Event Viewer.
+
+**Endpoint Investigation:** Sysmon, PowerShell, Windows Event Logs.
+
+**Threat Intelligence:** VirusTotal, AbuseIPDB, Shodan, Censys.
+
+**Lab Environments:** VirtualBox, Kali Linux, pfSense, Windows Server.
+
+**Documentation:** Microsoft Office, Markdown, GitHub.
+
+*This list reflects tools and technologies I have encountered and used through practical exercises and laboratory investigations.*
 
 ---
 
-## 🎓 Licenses & Certifications
-###CompTIAsec+
-https://www.credly.com/badges/7ad44723-8d95-4f92-be5e-190b163ecdc5/public_url
+## 🎓 Licences & Certifications
 
-### 🧠 Google Cybersecurity Professional Certificate (Coursera)  
-**Issuer:** Google via Coursera | **Issued:** August 2025  
-**Credential ID:** [60IN54M5HHMJ](https://www.coursera.org/account/accomplishments/specialization/60IN54M5HHMJ)  
-**Skills:** Cybersecurity Fundamentals · Threat & Vulnerability Management · Risk Assessment · Security Operations  
+### 🔐 CompTIA Security+
 
-### 🧩 Incident Detection and Response  
-**Issuer:** Google | **Issued:** August 2025  
-**Credential ID:** [HIVGW13BB1P9](https://www.coursera.org/account/accomplishments/certificate/HIVGW13BB1P9)  
-**Skills:** Incident Response · Intrusion Detection · Security Incident Management  
+**Issuer:** CompTIA | **Status:** Passed
 
-### 💻 Linux and SQL  
-**Issuer:** Google | **Issued:** August 2025  
-**Credential ID:** [NGQLW9U2AP3I](https://www.coursera.org/account/accomplishments/certificate/NGQLW9U2AP3I)  
-**Skills:** Linux · SQL  
+[View Security+ Badge](https://www.credly.com/badges/7ad44723-8d95-4f92-be5e-190b163ecdc5/public_url)
 
-### ⚙️ Manage Security Risks  
-**Issuer:** Google | **Issued:** August 2025  
-**Credential ID:** [View Credential](https://coursera.org/share/1a7c14128754f9c818b115c059851255)  
-**Skills:** Risk Assessment · Risk Management  
+### 🧠 Google Cybersecurity Professional Certificate
 
-### 🌐 Network and Network Security  
-**Issuer:** Google | **Issued:** August 2025  
-**Credential ID:** [9G4UEM2BRJT6](https://www.coursera.org/account/accomplishments/certificate/9G4UEM2BRJT6)  
-**Skills:** Network Security · Secure Network Architecture  
+**Issuer:** Google via Coursera | **Issued:** August 2025
 
-### 🔒 Assets, Threats, and Vulnerabilities  
-**Issuer:** Google | **Issued:** July 2025  
-**Credential ID:** [BY2K140QFEGW](https://www.coursera.org/account/accomplishments/certificate/BY2K140QFEGW)  
-**Skills:** Asset Protection · Threat Analysis · Vulnerability Management  
+[View Credential](https://www.coursera.org/account/accomplishments/specialization/60IN54M5HHMJ)
 
-### 🐍 Automate Cybersecurity Tasks with Python  
-**Issuer:** Google | **Issued:** July 2025  
-**Credential ID:** [XB7LI2XMP1DW](https://www.coursera.org/account/accomplishments/certificate/XB7LI2XMP1DW)  
-**Skills:** Python Programming · Automation · Security Scripting  
+**Skills:** Cybersecurity Fundamentals · Threat and Vulnerability Management · Risk Assessment · Security Operations.
 
-### 💼 ALX Virtual Assistant (Honors)  
-**Issuer:** ALX Africa | **Issued:** —  
-**Skills:** Task Automation · Digital Administration · Time Management  
+### 🛡️ Incident Detection and Response
 
-### 🔐 In Progress  
-- TryHackMe SAL 1
-   
+**Issuer:** Google | **Issued:** August 2025
+
+[View Credential](https://www.coursera.org/account/accomplishments/certificate/HIVGW13BB1P9)
+
+**Skills:** Incident Response · Intrusion Detection · Security Incident Management.
+
+### 🐧 Linux and SQL
+
+**Issuer:** Google | **Issued:** August 2025
+
+[View Credential](https://www.coursera.org/account/accomplishments/certificate/NGQLW9U2AP3I)
+
+### ⚙️ Manage Security Risks
+
+**Issuer:** Google | **Issued:** August 2025
+
+[View Credential](https://coursera.org/share/1a7c14128754f9c818b115c059851255)
+
+### 🌐 Network and Network Security
+
+**Issuer:** Google | **Issued:** August 2025
+
+[View Credential](https://www.coursera.org/account/accomplishments/certificate/9G4UEM2BRJT6)
+
+### 🔒 Assets, Threats, and Vulnerabilities
+
+**Issuer:** Google | **Issued:** July 2025
+
+[View Credential](https://www.coursera.org/account/accomplishments/certificate/BY2K140QFEGW)
+
+### 🐍 Automate Cybersecurity Tasks with Python
+
+**Issuer:** Google | **Issued:** July 2025
+
+[View Credential](https://www.coursera.org/account/accomplishments/certificate/XB7LI2XMP1DW)
+
+### 💼 ALX Virtual Assistant (Honors)
+
+**Issuer:** ALX Africa
+
+**Skills:** Task Automation · Digital Administration · Time Management.
+
+---
+
+## 🚀 Current Learning & Development
+
+- TryHackMe SOC Level 1 learning path and practical investigations.
+- Windows endpoint monitoring and threat hunting.
+- SIEM investigation and log analysis.
+- Network security and threat intelligence.
+- Building and documenting independent cybersecurity projects.
 
 ---
 
 ## 📘 Next Steps
 
+My journey is an ongoing process of learning, experimentation and practical development.
 
+I aim to continue strengthening my technical foundation, expanding my project portfolio and developing the skills required to contribute effectively to a Security Operations Centre.
 
-This repository will evolve into a comprehensive record of my growth, combining structured documentation with practical learning experiences.
-
-
-## 🔗 Connect With Me
-- 📧 **Email:** lateefadekola1234@gmail.com  
-- 💼 **LinkedIn:** [Lateef Adekola](https://www.linkedin.com/in/)  
-- 🌍 **GitHub:** [github.com/lateefadekola](https://github.com/lateefadekola)
-
-> “As an educator, I believe learning never stops — and in cybersecurity, learning is the ultimate defense.”
+**Still learning. Still building. Still committed to building a safer cyberspace.**
 
 ---
 
-© 2025 Lateef Abiodun Adekola — All rights reserved.
+## 🔗 Connect With Me
 
+- 📧 **Email:** [lateefadekola1234@gmail.com](mailto:lateefadekola1234@gmail.com)
+- 💼 **LinkedIn:** [Lateef Adekola](https://www.linkedin.com/in/adekolalateef/)
+- 🌍 **GitHub:** [stonecode-cyber](https://github.com/stonecode-cyber)
