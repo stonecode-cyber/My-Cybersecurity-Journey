@@ -54,7 +54,7 @@ This repository serves as both a learning archive and a professional portfolio.
 It documents my efforts to:
 
 - Develop practical cybersecurity and SOC Analyst skills.
-- Document TryHackMe exercises and investigations.
+- Document all exercises and investigations.
 - Build independent cybersecurity projects.
 - Practise security monitoring, threat detection and incident analysis.
 - Develop technical reports, investigation walkthroughs and documentation.
