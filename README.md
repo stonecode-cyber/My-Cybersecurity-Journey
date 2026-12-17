@@ -1,8 +1,8 @@
 # 🛡️ My Cybersecurity Journey
 
-Welcome to my Cybersecurity Journey Repository — a record of my transition from education into cybersecurity.
+Welcome to my Cybersecurity Journey repository — a record of my transition from education into cybersecurity.
 
-This repository showcases my continuous learning, professional development, hands-on projects and technical investigations as I work towards becoming a cybersecurity professional, with a focus on **Security Operations (SOC), Blue Team operations and threat detection**.
+This repository showcases my continuous learning, professional development, hands-on projects and technical investigations as I develop my skills in **Security Operations (SOC), Blue Team operations and threat detection**.
 
 My goal is simple: to keep learning, building practical skills and contributing towards a safer cyberspace.
 
@@ -10,7 +10,7 @@ My goal is simple: to keep learning, building practical skills and contributing 
 
 ## 👤 About Me
 
-I'm **Lateef Abiodun Adekola**, an educator turned cybersecurity professional in development, with a growing focus on Security Operations and Blue Team security.
+I'm **Lateef Abiodun Adekola**, an educator transitioning into cybersecurity, with a growing focus on Security Operations and Blue Team security.
 
 My background in education, mentoring and community development has strengthened my communication, analytical thinking, problem-solving and knowledge-sharing skills.
 
@@ -36,11 +36,15 @@ My cybersecurity learning and practical experience cover:
 - Incident response and security documentation.
 
 I continue to strengthen these skills through TryHackMe labs, independent projects and virtual lab environments.
+
+---
+
 ## 🚀 My Cybersecurity Projects
 
-Explore my practical cybersecurity projects, hands-on investigations and technical exercises in the Projects directory.
+Explore my practical cybersecurity projects, hands-on investigations and technical exercises.
 
 👉 **[View My Cybersecurity Projects](https://github.com/stonecode-cyber/My-Cybersecurity-Journey/tree/main/Projects)**
+
 ---
 
 ## 🎯 Goals of This Repository
@@ -60,14 +64,10 @@ It documents my efforts to:
 
 ## 📂 Repository Structure
 
-| **Folder** | **Description** |
+| Folder | Description |
 |---|---|
-| `google_cybersecurity_course/` | Google Cybersecurity certificate exercises and documentation. |
-| `tryhackme_projects/` | TryHackMe labs, practical exercises and walkthroughs. |
-| `documentation/` | Technical documentation, procedures and security guides. |
-| `projects/` | Independent cybersecurity projects and investigations. |
-| `learning_resources/` | Study materials and useful cybersecurity references. |
-| `certifications/` | Professional certifications and achievements. |
+| `Projects/` | Independent cybersecurity projects, practical investigations and technical documentation. |
+| `README.md` | Overview of my cybersecurity journey, skills, certifications and portfolio. |
 
 ---
 
