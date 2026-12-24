@@ -56,8 +56,11 @@ Welcome to my practical cybersecurity portfolio. This repository showcases my ha
 | **Project** | **Description** |
 |---|---|
 | [Linux Logging and Threat Detection](https://github.com/stonecode-cyber/LINUX-lOGGING-THREAT-DETECTION) | Investigation of Linux system and authentication logs, SSH brute-force activity, suspicious processes, reverse shells, privilege escalation, malware, cryptominers and persistence mechanisms. |
+| [Linux File Permissions & Access Control](https://github.com/stonecode-cyber/LINUX-FILE-PERMISION-AND-ACCESS-DIRECTORY-PROJECT) | Practical Linux access control exercise involving file and directory permission analysis, hidden file protection and permission management using `chmod` and `ls`. |
 
-## Ongoing Development
+
+
+
 
 I continue to expand this portfolio through practical labs, security investigations and independent projects.
 
