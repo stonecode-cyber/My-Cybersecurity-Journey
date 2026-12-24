@@ -51,6 +51,11 @@ Welcome to my practical cybersecurity portfolio. This repository showcases my ha
 | [Splunk Ransomware Investigation](https://github.com/stonecode-cyber/Splunk-ransomware-investigation) | SIEM-based investigation of ransomware-related activity. |
 | [Incident Response Project](https://github.com/stonecode-cyber/INCIDENT-RESPONSE-PROJECT) | Practical exploration of incident response processes. |
 
+## 7. Linux Security & Threat Detection
+
+| **Project** | **Description** |
+|---|---|
+| [Linux Logging and Threat Detection](https://github.com/stonecode-cyber/LINUX-LOGGING-AND-THREAT-DETECTION-PROJECT) | Investigation of Linux system and authentication logs, SSH brute-force activity, suspicious processes, reverse shells, privilege escalation, malware, cryptominers and persistence mechanisms. |
 ---
 
 ## Ongoing Development
