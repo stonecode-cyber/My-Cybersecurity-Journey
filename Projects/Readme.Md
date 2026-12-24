@@ -1,5 +1,5 @@
 
-# Cybersecurity Projects Portfolio
+# MY Cybersecurity Projects Portfolio
 
 Welcome to my practical cybersecurity portfolio. This repository showcases my hands-on projects, technical investigations and applied security exercises as I develop my skills in Security Operations, threat detection and incident response.
 
