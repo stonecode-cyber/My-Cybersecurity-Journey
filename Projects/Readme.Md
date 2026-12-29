@@ -58,7 +58,11 @@ Welcome to my practical cybersecurity portfolio. This repository showcases my ha
 | [Linux Logging and Threat Detection](https://github.com/stonecode-cyber/LINUX-lOGGING-THREAT-DETECTION) | Investigation of Linux system and authentication logs, SSH brute-force activity, suspicious processes, reverse shells, privilege escalation, malware, cryptominers and persistence mechanisms. |
 | [Linux File Permissions & Access Control](https://github.com/stonecode-cyber/LINUX-FILE-PERMISION-AND-ACCESS-DIRECTORY-PROJECT) | Practical Linux access control exercise involving file and directory permission analysis, hidden file protection and permission management using `chmod` and `ls`. |
 
+## 8. Malware Analysis & Threat Investigation
 
+| Project | Description |
+|---|---|
+| [Malware Analysis](https://github.com/stonecode-cyber/MALWARE_ANALYSIS/blob/main/MALWARE-ANALYSIS-LAB-WALKTHROUGH.Md) | Hands-on static and dynamic malware analysis, malware classification, file hashing, PE file inspection, IOC extraction and investigation of suspicious executables, encoded URLs, malicious domains and Living-off-the-Land (LOTL) techniques using REMnux, PE-Bear, PEStudio, VirusTotal, Hybrid Analysis and CyberChef. |
 
 
 
